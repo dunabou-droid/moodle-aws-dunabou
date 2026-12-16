@@ -246,7 +246,7 @@ Finalment, he executat l'script de Moodle per buidar la memòria cau:
 ```bash
 sudo -u www-data php /var/www/moodle/admin/cli/purge_caches.php
 ```
-![Després de buidar la memòria cau](captura11.png)
+![Després de buidar la memòria cau](captures/captura11.png)
 
 En aquesta captura es veu l'execució de la purga de la memòria cau. Després de buidar-la, el tema, els colors, el peu de pàgina i els textos personalitzats continuen apareixent correctament.
 
