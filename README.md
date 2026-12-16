@@ -263,10 +263,3 @@ Crec que separar les personalitzacions del nucli és important perquè facilita 
 
 Com a millora, afegiria més personalitzacions visuals i provaria altres connectors que poguessin ser útils per al professorat i l'alumnat.
 
-## 7. Neteja (activitat 4)
-
-Un cop avaluada la pràctica he esborrat la instància, els discos, les instantànies, el parell de claus i he alliberat la IP elàstica.
-
-![Neteja d'AWS](captures/17-neteja.png)
-
-*[[COMPLETA: què es veu: instància terminada, IP elàstica alliberada, sense volums ni instantànies.]]*
