@@ -1,0 +1,32 @@
+{{!
+    Sobreescriptura de theme_boost/footer.mustache (tema fill elmeucentre).
+
+    L'original és a public/theme/boost/templates/footer.mustache i NO es toca.
+    Aquesta còpia afegeix, abans de tancar el <footer>, el bloc amb el nom i
+    l'adreça del centre. Compara-la amb l'original de la teva versió de Moodle
+    (diff) i, si l'estructura és diferent, parteix de l'original i afegeix
+    només el bloc <div class="elmeucentre-footer">.
+}}
+<footer id="page-footer" class="footer-popover bg-white" data-region="footer-container-popover">
+    <div class="footer-content-popover container" data-region="footer-content-popover">
+        <div class="footer-section p-3 border-bottom">
+            <div class="logininfo">
+                {{{ output.login_info }}}
+            </div>
+            <div class="tool_usertours-resettourcontainer"></div>
+            {{{ output.standard_footer_html }}}
+            {{{ output.standard_end_of_body_html }}}
+        </div>
+    </div>
+    <div class="footer-content-debugging footer-dark bg-dark text-light">
+        <div class="container-fluid footer-dark-inner">
+            {{{ output.debug_footer_html }}}
+        </div>
+    </div>
+
+    <div class="elmeucentre-footer">
+        <div class="elmeucentre-footer-name">{{#str}} centername, theme_elmeucentre {{/str}}</div>
+        <div>{{#str}} centeraddress, theme_elmeucentre {{/str}}</div>
+        <div>{{#str}} centercontact, theme_elmeucentre {{/str}}</div>
+    </div>
+</footer>

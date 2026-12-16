@@ -1,0 +1,42 @@
+// Estils propis de l'Institut Serra Blava.
+// S'afegeixen al final del full d'estils de Boost.
+// $primary i $elmeucentre-accent es defineixen a lib.php (pre SCSS).
+
+// 1. Barra de navegació superior: filet groc d'accent
+.navbar.fixed-top {
+    border-bottom: 3px solid $elmeucentre-accent;
+}
+
+// 2. Títols de pàgina amb el color del centre
+h1,
+.h1 {
+    color: $primary;
+    font-weight: 700;
+}
+
+// 3. Targetes (cursos, blocs) amb vora superior de color i cantonades arrodonides
+.card {
+    border-top: 4px solid $primary;
+    border-radius: 0.5rem;
+}
+
+// 4. Botons primaris: més arrodonits i en majúscula inicial
+.btn-primary {
+    border-radius: 2rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+}
+
+// 5. Bloc personalitzat del peu de pàgina (plantilla footer.mustache)
+.elmeucentre-footer {
+    background-color: $primary;
+    color: #fff;
+    padding: 1rem 1.5rem;
+    margin-top: 1rem;
+    border-top: 4px solid $elmeucentre-accent;
+    text-align: center;
+    font-size: 0.9rem;
+
+    a { color: $elmeucentre-accent; }
+    .elmeucentre-footer-name { font-weight: 700; font-size: 1.05rem; }
+}

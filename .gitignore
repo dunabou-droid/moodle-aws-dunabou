@@ -1,0 +1,5 @@
+# Mai pugis contrasenyes ni claus
+scripts/.env
+.env
+*.pem
+*.log
