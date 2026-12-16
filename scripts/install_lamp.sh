@@ -1,6 +1,6 @@
 #!/bin/bash
 # install_lamp.sh - Apache + MariaDB + PHP 8.3 amb les extensions de Moodle 5.3
-# Ubuntu Server 24.04 LTS. Executa'l amb: sudo ./install_lamp.sh
+# Ubuntu Server 24.04 LTS. 
 set -euo pipefail
 cd "$(dirname "$0")"
 
